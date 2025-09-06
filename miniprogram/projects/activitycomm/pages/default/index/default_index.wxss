@@ -273,3 +273,23 @@ page {
 	display: flex;
 	align-items: baseline;
 }
+
+.list-title {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 40rpx 0 20rpx;
+}
+
+.list-title .line {
+	width: 100rpx;
+	height: 2rpx;
+	background-color: #ccc;
+}
+
+.list-title .text {
+	font-size: 30rpx;
+	color: #999;
+	margin: 0 20rpx;
+}

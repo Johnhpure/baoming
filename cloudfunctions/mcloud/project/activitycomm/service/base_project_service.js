@@ -18,7 +18,7 @@ class BaseProjectService extends BaseService {
 	async initSetup() {
 		let F = (c) => 'bx_' + c;
 		const INSTALL_CL = 'setup_activitycomm';
-		const COLLECTIONS = ['setup', 'admin', 'log', 'news', 'activity', 'activity_join', 'comment', 'fav', 'user'];
+		const COLLECTIONS = ['setup', 'admin', 'log', 'news', 'activity', 'activity_join', 'fav', 'user'];
 		const CONST_PIC = '/images/cover.gif';
 
 

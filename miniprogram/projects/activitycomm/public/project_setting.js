@@ -32,16 +32,13 @@ module.exports = { //activitycomm
 
 	ACTIVITY_NAME: '活动',
 	ACTIVITY_CATE: [
-		{ id: 1, title: '体育竞技' },
-		{ id: 2, title: '闲聊小聚' },
-		{ id: 3, title: '户外活动' },
-		{ id: 4, title: '创业碰撞' },
-		{ id: 5, title: '晨练晨跑' }, 
-		{ id: 6, title: '公益活动' },
-		{ id: 7, title: '休闲娱乐' },
-		{ id: 8, title: '学术活动' },
-		{ id: 9, title: '教育培训' },
-		{ id: 10, title: '其他活动' },
+		{ id: 1, title: '商务培训' },
+		{ id: 2, title: '合伙人培训' },
+		{ id: 3, title: '技术培训' },
+		{ id: 4, title: '市场培训' },
+		{ id: 5, title: '财务培训' },
+		{ id: 6, title: '产品培训' },
+		{ id: 7, title: '区域会议' },
 	],
 	ACTIVITY_FIELDS: [
 		{ mark: 'time', title: '预计时长(小时)', type: 'digit', must: true },
@@ -73,10 +70,6 @@ module.exports = { //activitycomm
 
 
 	COMMENT_NAME: '评价',
-	COMMENT_FIELDS: [
-		{ mark: 'content', title: '评价内容', type: 'textarea', must: true },
-		{ mark: 'img', title: '图片', type: 'image', min: 0, max: 8, must: false },
-
-	],
+	COMMENT_FIELDS: [],
 
 }

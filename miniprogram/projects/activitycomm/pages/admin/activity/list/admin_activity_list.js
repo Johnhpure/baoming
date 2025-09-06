@@ -169,7 +169,7 @@ Page({
 		let vouch = this.data.dataList.list[idx].ACTIVITY_VOUCH;
 		let vouchDesc = (vouch == 0) ? '推荐到首页' : '取消首页推荐';
 
-		let itemList = ['预览', orderDesc, vouchDesc, '生成专属二维码', '评论管理'];
+		let itemList = ['预览', orderDesc, vouchDesc, '生成专属二维码'];
 		let id = pageHelper.dataset(e, 'id');
 
 		wx.showActionSheet({
@@ -202,10 +202,8 @@ Page({
 						})
 						break;
 					}
-					case 4: { //评论管理  
-						wx.navigateTo({
-							url: '../../../comment/list/comment_list?source=admin&id=' + id,
-						})
+					case 4: {
+						// 评论管理功能已移除
 						break;
 					}
 				}

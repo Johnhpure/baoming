@@ -68,11 +68,11 @@ module.exports = {
 	'admin/news_status': 'admin/admin_news_controller@statusNews#demo',
 
 
-	// 评论
-	'comment/list': 'comment_controller@getCommentList',
-	'comment/insert': 'comment_controller@insertComment',
-	'comment/update_forms': 'comment_controller@updateCommentForms',
-	'comment/del': 'comment_controller@delComment', 
+	// 评论 (功能已移除)
+	// 'comment/list': 'comment_controller@getCommentList',
+	// 'comment/insert': 'comment_controller@insertComment',
+	// 'comment/update_forms': 'comment_controller@updateCommentForms',
+	// 'comment/del': 'comment_controller@delComment',
 	
 	// 活动
 	'activity/list': 'activity_controller@getActivityList',
